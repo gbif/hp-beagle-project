@@ -17,22 +17,10 @@ var siteConfig = {
       "id": "occurrenceKey"
     },
     {
-      "id": "collectionSearch"
-    },
-    {
-      "id": "collectionKey"
-    },
-    {
       "id": "datasetSearch"
     },
     {
       "id": "datasetKey"
-    },
-    {
-      "id": "institutionSearch"
-    },
-    {
-      "id": "institutionKey"
     },
     {
       "id": "literatureSearch"
@@ -43,8 +31,6 @@ var siteConfig = {
     // TODO: you should remove types you do not want to use
     "OCCURRENCE",
     "DATASET",
-    "COLLECTION",
-    "INSTITUTION",
     "LITERATURE"
   ],
   "dataHeader": {
@@ -79,17 +65,6 @@ var siteConfig = {
       "cmsLocale": "en-GB",
       "gbifOrgLocalePrefix": "",
       "mapTileLocale": "en"
-    },
-    {
-      "code": "da",
-      "localeCode": "da",
-      "label": "Dansk",
-      "default": false,
-      "textDirection": "ltr",
-      "iso3LetterCode": "dan",
-      "cmsLocale": "en-GB",
-      "gbifOrgLocalePrefix": "",
-      "mapTileLocale": "en"
     }
   ],
   "messages": {},
@@ -98,22 +73,11 @@ var siteConfig = {
       "type": "in",
       "key": "publishingOrg",
       "values": [
-        "760d5f24-4c04-40da-9646-1b2c935da502",
-        "2e7df380-8356-4533-bcb3-5459e23c794e",
-        "8e1a97a0-3ca8-11d9-8439-b8a03c50a862"
+        "ad2c7028-26fd-49c6-88d2-457c207c387b",
+        "da86174a-a605-43a4-a5e8-53d484152cd3"
       ]
     },
-    "highlightedFilters": [
-      "taxonKey",
-      "verbatimScientificName",
-      "institutionKey",
-      "collectionKey",
-      "catalogNumber",
-      "recordedBy",
-      "identifiedBy"
-    ],
     "excludedFilters": [
-      "occurrenceStatus",
       "networkKey",
       "hostingOrganizationKey",
       "protocol",
@@ -121,7 +85,7 @@ var siteConfig = {
       "institutionCode",
       "collectionCode"
     ],
-    "defaultEnabledTableColumns": [
+    /*"defaultEnabledTableColumns": [
       "features",
       "institutionKey",
       "collectionKey",
@@ -130,7 +94,7 @@ var siteConfig = {
       "year",
       "recordedBy",
       "identifiedBy"
-    ],
+    ],*/
     "tabs": [
       "table",
       "gallery",
@@ -143,26 +107,6 @@ var siteConfig = {
       "lat": 52,
       "lng": 12,
       "zoom": 4.911544076366507
-    }
-  },
-  "collectionSearch": {
-    excludedFilters: ['country', 'active'],
-    // highlightedFilters: ['q', 'type', 'publishingOrg', 'license'],
-    // defaultTableColumns: ['title', 'description', 'publisher', 'type', 'occurrenceCount', 'literatureCount'],
-    scope: {
-      // TODO: you should add a scope here if you need search to be limited to a subset
-      // search filters have the format {field: [values]}
-      active: true
-    },
-  },
-  "institutionSearch": {
-    // excludedFilters: ['country', 'active'],
-    // highlightedFilters: ['q', 'type'],
-    // defaultTableColumns: ['title', 'type'],
-    scope: {
-      // TODO: you should add a scope here if you need search to be limited to a subset
-      // search filters have the format {field: [values]}
-      active: true
     }
   },
   "datasetSearch": {
