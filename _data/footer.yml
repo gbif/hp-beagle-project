@@ -4,44 +4,29 @@
 # You can also add a small print license statement at the bottom.
 
 # Columns (the more you add, the narrower they will be)
-columns:
-  - name: Column example
-    description: | # Can be Markdown and multiline as shown here. 
-      This is an example column. You can add as many as you want.
-      Each column can have a name, an optional description and optional links.
-      You can also enable social icons for a column (e.g. for a "Contact" column).
-    links:
-    - text: Name of project partner 1
-      href: http://example.com
-    - text: Name of project partner 2
-      href: http://example.com
+# No columns for now (see the commented example below)
+columns: []
 
-  - name: Code
-    description: | # Can be Markdown
-      See `_data/footer.yml` to customize the footer.
-  
-  - name: Contact
-    description: | # Can be Markdown
-      Social icons links defined in `_config.yml`
-      * Street name
-      * 1234 postal code
-      * Country
-    connectIcons: true # Show social icons (defined in _config.yml)
+# Shown below the columns, outside of them. Can be Markdown
+other: |
+  <img src="/assets/images/eu-funded.png" alt="Funded by the European Union" width="240" height="53">
+
+  BEAGLE (Biodiversity methods for advanced monitoring at large scales) receives funding from the European Union’s Horizon Europe Research and Innovation Programme (ID No 101288886). Views and opinions expressed are, however, those of the author(s) only and do not necessarily reflect those of the European Union and the European Research Executive Agency (REA). The EU and REA cannot be held responsible for them.
 
 
-  # EXAMPLE - just leave this commented out at the bottom of the file for future reference
-  # You can add as many columns as you want
+# EXAMPLE - just leave this commented out at the bottom of the file for future reference
+# You can add as many columns as you want
 
-  #columns:
-  #- name: Group name
-  #  description: |
-  #    An optional description. Can be markdown
-  #  links: # optional as well
-  #  - text: link title
-  #    href: http://example.com
-  #  - text: link title 2
-  #    href: http://example2.com
-  #  connectIcons: true # optional - show social icons (defined in _config.yml)
+#columns:
+#- name: Group name
+#  description: |
+#    An optional description. Can be markdown
+#  links: # optional as well
+#  - text: link title
+#    href: http://example.com
+#  - text: link title 2
+#    href: http://example2.com
+#  connectIcons: true # optional - show social icons (defined in _config.yml)
 
 
 # Below is configuration for a small print license statement to add at the bottom of the footer. Can be Markdown

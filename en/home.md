@@ -1,18 +1,22 @@
 ---
 lang-ref: home
 layout: home
-title: My headline
-description: Lorem markdownum spatium limes indefessus neque *at* orat aestuat
-background: /assets/images/placeholders/templates/w1600h800.png
-imageLicense: None for this image
+title: Next-generation biodiversity monitoring across terrestrial, freshwater, and marine ecosystems
+description: Open Biodiversity datasets mobilized in GBIF through the [BEAGLE project](https://beagle-project.eu/)
+background: /assets/images/placeholders/home.jpg
+imageLicense: |
+  [Taraxacum officinale](/occurrence/search?occurrenceId=https%3A%2F%2Fminka-sdg.org%2Fobservations%2F632786&entity=o_5904830149) Weber ex F.H.Wigg. observed in Ukraine by viktor (licensed under CC BY 4.0)
 height: 70vh
+overlayColor: "#0a2397a3"  # colour laid over the hero image
 cta:
-  - text: Occurrences
+  - text: Explore
     href: /occurrence/search
     isPrimary: true # this will break as it is illegal yaml
-  - text: Datasets
-    href: /dataset/search
 permalink: /
+navbar:
+  color: transparent
+  hasWhiteText: true
+  floating: true
 ---
 
 Edit `/home.md` to change the text.

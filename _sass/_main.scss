@@ -1,5 +1,136 @@
 // $navbar-dropdown-arrow: #f00;
+$navbar-height: 5rem;                 // taller navbar to fit a larger logo
+$navbar-item-img-max-height: 3.5rem;  // Bulma's cap on the logo height (default 1.75rem)
 @import "theme/_main";
 
 // You can add additional styling here
 @import "_example"; // either as inline css or as a separate file as in this case
+
+// The theme hard-codes height="28" on the logo <img>, so set the height in CSS too
+.navbar-logo_img {
+  height: $navbar-item-img-max-height;
+  width: auto;
+}
+
+// Inset the navbar contents from the left/right edges of the page
+.navbar-content {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+// More space between the logo and the menu items (desktop only; on mobile the brand holds the burger)
+@media screen and (min-width: $navbar-breakpoint) {
+  .navbar-brand {
+    margin-right: 2.5rem;
+  }
+}
+
+// Footer: same navy as the BEAGLE project site, with white text
+.footer {
+  background: #262262;
+  color: white;
+  padding: 4rem 2rem;
+
+  a, .footer-column-name {
+    color: white;
+  }
+
+  // Funding statement: logo next to the text, as on beagle-project.eu
+  .footer-footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 1.75rem;
+    text-align: left;
+    flex-wrap: nowrap;
+
+    > p {
+      margin: 0;
+    }
+    > p:last-child {
+      font-size: 0.8125rem;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.75);
+    }
+    img {
+      display: block;
+      max-width: none;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .footer-footer {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+}
+
+// Hero text: narrow centred column. Hierarchy from size, weight and colour.
+.floatingHero {
+  .feature-text,
+  .feature-description {
+    max-width: 34rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .feature-title,
+  .feature-title p,
+  .feature-description,
+  .feature-description p {
+    line-height: 1.3;
+    text-wrap: balance;   // even line lengths, no lonely last word
+    text-shadow: 0 1px 14px rgba(0, 0, 0, 0.45);  // keeps white text readable over the photo
+  }
+  .feature-title,
+  .feature-title p {
+    font-size: 2.25rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+  }
+  .feature-title {
+    margin-bottom: 1.25rem;
+  }
+  .feature-description,
+  .feature-description p {
+    font-size: 1.125rem;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.9);
+  }
+  .feature-description {
+    width: auto;
+    margin-bottom: 2rem;
+    a {
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+    }
+  }
+
+  // Green call-to-action button with white text (only this button; the primary colour is blue)
+  .feature-cta .button.is-primary {
+    background-color: #9DD15A;
+    border-color: #9DD15A;
+    color: white;
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+    &:hover,
+    &:focus {
+      background-color: #8bc047;
+      border-color: #8bc047;
+      color: white;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .feature-title,
+    .feature-title p {
+      font-size: 1.75rem;
+    }
+    .feature-description,
+    .feature-description p {
+      font-size: 1rem;
+    }
+  }
+}

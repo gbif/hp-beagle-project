@@ -70,11 +70,21 @@ var siteConfig = {
   "messages": {},
   "occurrenceSearch": {
     "scope": {
-      "type": "in",
-      "key": "publishingOrg",
-      "values": [
-        "ad2c7028-26fd-49c6-88d2-457c207c387b",
-        "da86174a-a605-43a4-a5e8-53d484152cd3"
+      "type": "or",
+      "predicates": [
+        {
+          "type": "like",
+          "key": "projectId",
+          "value": "*BEAGLE*"
+        },
+        {
+        "type": "in",
+        "key": "publishingOrg",
+        "values": [
+          "ad2c7028-26fd-49c6-88d2-457c207c387b",
+          "da86174a-a605-43a4-a5e8-53d484152cd3"
+        ]
+      }
       ]
     },
     "excludedFilters": [
